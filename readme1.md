@@ -95,6 +95,7 @@ c = 15
 **Important logical thinking skills**
 
 |Skill|	Meaning|
+|-----|--------|
 |Observation|	Carefully notice the given information|
 |Reasoning|	Think about why something is true|
 |Comparison|	Identify similarities and differences|
