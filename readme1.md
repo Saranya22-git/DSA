@@ -8,6 +8,7 @@ Hey everybody!!!
     - [**What is Logical Thinking?**](#what-is-logical-thinking)
     - [**What is Computational Thinking?**](#what-is-computational-thinking)
     - [**Breaking Complex Problems into Smaller Problems**](#breaking-complex-problems-into-smaller-problems)
+    - [**Identifying Patterns**](#identifying-patterns)
 
 # **LOGICAL THINKING & PROBLEM-SOLVING FOUNDATIONS**
 
@@ -196,5 +197,40 @@ c = 15
 
 ---
 
+### **Identifying Patterns**
 
+*A pattern is a sequence or arrangement that follows a particular rule or repeats in a predictable way.*
+
+**Number pattern example**
+
+*Consider ```2,4,6,8,10,?```*
+
+- *2 → 4: Add 2*
+- *4 → 6: Add 2*
+- *6 → 8: Add 2*
+- *8 → 10: Add 2*
+
+*The rule is add 2. Therefore ```10+2=12```*
+
+---
+
+**Common patterns**
+
+|Pattern|	Example|	Rule|
+|-------|--------|------|
+|Addition|	2, 4, 6, 8|	Add 2|
+|Subtraction|	20, 15, 10, 5|	Subtract 5|
+|Multiplication|	3, 6, 12, 24|	Multiply by 2|
+|Division|	100, 50, 25|	Divide by 2|
+|Repetition|	A, B, A, B	|Repeat A, B|
+
+---
+
+**Programming example:** *Suppose you have the list ```numbers = [2,4,6,8,10]```*
+
+*You observe that every number increases by 2. Identifying this rule can help you solve problems involving sequences, arrays and loops.*
+
+*Pattern recognition is the process of identifying repeated behaviours, similarities or reltionships in data or problems to understand their underlying rules and solve them efficiently.*
+
+---
 
