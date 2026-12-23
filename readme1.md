@@ -12,6 +12,7 @@ Hey everybody!!!
     - [**Understanding problem statements**](#understanding-problem-statements)
     - [**Identifying inputs and expected outputs**](#identifying-inputs-and-expected-outputs)
     - [**Identifying constraints**](#identifying-constraints)
+    - [**Identifying edge cases**](#identifying-edge-cases)
 
 # **LOGICAL THINKING & PROBLEM-SOLVING FOUNDATIONS**
 
@@ -312,3 +313,83 @@ age = 25
 
 ---
 
+### **Identifying edge cases**
+
+*Edge cases are special or unusual inputs that may cause a program to behave differently or produce errors.*
+
+**Example:** *Write a program to divide two numbers*
+
+```python
+a = 10
+b = 2
+```
+
+**Output:** *5*
+
+*Now consider*
+
+```python
+a = 10
+b = 0
+```
+
+*We cannot divide a number by zero. This is an edge case that our program must handle.*
+
+```python
+if b == 0:
+  print("Cannot divide by zero")
+else:
+  print(a/b)
+```
+
+---
+
+**Common types of edge cases**
+
+|Edge case|	Example|
+|------------------|
+|Zero value|	number = 0|
+|Negative value|	number = -5|
+|Empty list|	numbers = []|
+|Single element|	numbers = [10]|
+|Duplicate values|	[5, 5, 5]|
+|Very large value|	number = 1000000000|
+|Boundary values|	Minimum or maximum allowed input|
+
+---
+
+**Example:** *Find the largest number in a list ```numbers = [10,25,15,40]```*
+
+- **Case 1: Empty list**
+
+  ```python
+  numbers = []
+  ```
+
+  *There is no number to find. Our program needs to handle this situation*
+
+- **Cae 2: One element**
+
+  ```python
+  numbers = [10]
+  ```
+
+  *Expected output ```10```*
+
+- **Case 3: Duplicate values**
+
+  ```python
+  numbers = [20,20,20]
+  ```
+
+  *Expected output is ```20```*
+
+- **Case 4: Negative numbers**
+
+  ```python
+  numbers = [-10,-5,-20]
+  ```
+
+  *Expected output ```-5```*
+
+---
