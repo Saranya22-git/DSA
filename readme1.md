@@ -1,0 +1,199 @@
+Hey everybody!!!
+
+# **TABLE OF CONTENTS**
+- [**TABLE OF CONTENTS**](#table-of-contents)
+- [**LOGICAL THINKING \& PROBLEM-SOLVING FOUNDATIONS**](#logical-thinking--problem-solving-foundations)
+  - [**Understanding Problem-Solving**](#understanding-problem-solving)
+    - [**What is Problem Solving?**](#what-is-problem-solving)
+    - [**What is Logical Thinking?**](#what-is-logical-thinking)
+    - [**What is Computational Thinking?**](#what-is-computational-thinking)
+    - [**Breaking Complex Problems into Smaller Problems**](#breaking-complex-problems-into-smaller-problems)
+
+# **LOGICAL THINKING & PROBLEM-SOLVING FOUNDATIONS**
+
+## **Understanding Problem-Solving**
+
+### **What is Problem Solving?**
+
+*Problem-solving means understanding a problem and finding a step-by-step solution to solve it.*
+
+**Example:** *You want to make a cup of tea*
+
+*You cannot make tea without following some steps*
+1. *Take a vessel*
+2. *Add water*
+3. *Heat the water*
+4. *Add tea powder*
+5. *Add milk and sugar*
+6. *Boil the mixture*
+7. *Filter and serve*
+
+*You followed a sequence of steps to acheive your expected result.That is problem-solving.*
+
+**Programming Example:** *Find the sum of two numbers*
+
+**Input:**
+- *First number - 10*
+- *Second number - 20*
+
+**Expected Output:** *30*
+
+- *Take two numbers*
+- *Add the numbers*
+- *Store the result*
+- *Display the result*
+
+```python
+a = 10
+b = 20
+
+c = a + b
+print(c)                # 30
+```
+
+*Problem-Solving in programming is the process of understanding a given problem, identifying its inputs and expected outputs, developing a logical step-by-step solution and implementing that solution using a programming language.*
+
+---
+
+### **What is Logical Thinking?**
+
+*Logical thinking means using facts, information and reasoning to reach a correct conclusion step by step.*
+
+*Imagine this situation*
+- *You woke up late*
+- *Your college bus leaves at 8:00 AM*
+- *The current time is 7:50 AM*
+- *It takes 20 minutes to reach the bus stop*
+
+*Can you catch the bus?*
+
+- *Current time 7:50 AM*
+- *Bus departure time 8:00 AM*
+- *Time available 10 minutes*
+- *Tracel time 20 minutes*
+
+*You cannot reach the bus stop before the bus leaves. We didn't guess. We used the given information and reasoning.*
+
+---
+
+**Programming example:** *Suppose you have three numbers and your task is to find the largest number*
+
+```python
+a = 10
+b = 25
+c = 15
+```
+
+- *Compare ```a``` and ```b```*
+- *10 is smaller than 25*
+- *Compare 25 and 15*
+- *25 is greater than 15*
+- *Therefore, the largest number is 25*
+
+---
+
+**Important logical thinking skills**
+
+|Skill|	Meaning|
+|Observation|	Carefully notice the given information|
+|Reasoning|	Think about why something is true|
+|Comparison|	Identify similarities and differences|
+|Decision-making|	Choose an answer based on evidence|
+|Conclusion|	Reach an answer using logical steps|
+
+---
+
+*Logical thinking is the ability to analyze information, identify relationships, and make decisions using facts and step-by-step reasoning rather than guessing.*
+
+---
+
+### **What is Computational Thinking?**
+
+*Computational thinking means approaching a problem in an organised way so that we can develop a solution that a computer can execute.*
+
+*It involves four important concepts*
+
+- **Decomposition:** *Breaking a big problem into smaller problems*
+
+  **Example:** *You want to build a student result calculator*
+
+  *Instead of solving everything together divide it into*
+  - *Get student marks*
+  - *Calculate total marks*
+  - *Calculate percentage*
+  - *Determine pass or fail*
+  - *Display the result*
+
+  *This is decomposition*
+
+- **Pattern Recognition:** *Identifying similarities or repeated patterns*
+
+  **Example:**
+  - *2,4,6,8,10*
+  - *10,20,30,40,50*
+
+  *Both sequences increase by adding a fixed number each time*
+
+- **Abstraction:** *Focusing on important information and ignoring unnecessary details*
+
+  **Example:** *You want to calculate a student's percentage*
+
+  *You have these details*
+  - *Student name*
+  - *Student age*
+  - *Student address*
+  - *Marks in five subjects*
+  - *Student phone number*
+
+  *Only the marks in five subjects is enough. We can ignore the other details for this calculation.*
+
+- **Algorithm Design:** *Creating step-by-step instructions to solve the problem*
+
+  **Example:** *Find the sum of three numbers*
+
+  - *Start*
+  - *Take three numbers*
+  - *Add the numbers*
+  - *Store the result*
+  - *Display the result*
+  - *Stop*
+
+  *This is an algorithm*
+
+---
+
+### **Breaking Complex Problems into Smaller Problems**
+
+- *When a problem is too large or complicated, we divide it into smaller, simpler tasks.*
+- *Instead of solving everything at once, we solve one small task at a time and combine the results.*
+- *This is also called Decomposition.*
+
+*Imagine you want to organise a birthday party*
+
+*Instead of thinking about the entire party as one big task divide it*
+- *Prepare the guest list*
+- *Choose the location*
+- *Arrange food and drinks*
+- *Buy decorations*
+- *Send invitations*
+- *Organise the celebration*
+
+*Each task is easier to manage individually*
+
+---
+
+**Programming example:** *Imagine you want to build a Student Result Management System*
+
+*We can divide it into smaller tasks*
+
+- **Task 1:** *Store students details*
+- **Task 2:** *Collect subject marks*
+- **Task 3:** *Calculate total and average*
+- **Task 4:** *Generate result*
+
+*Decomposition is the process of breaking a complex problem into smaller, manageable subproblems so that each part can be solved independently and combined to achieve the final solution.*
+
+---
+
+
+

@@ -1,1133 +1,1269 @@
-# 🚀 COMPLETE SOFTWARE ENGINEERING 
+# DATA STRUCTURES AND ALGORITHMS (DSA)
 
-# 🔰 PHASE 1 — COMPUTER & PROGRAMMING FOUNDATIONS ⭐⭐⭐⭐⭐
+# PHASE 0 – LOGICAL THINKING & PROBLEM-SOLVING FOUNDATIONS
 
-## 1.1 Introduction to Computers
+## 0.1 Understanding Problem-Solving
+- What is problem-solving?
+- What is logical thinking?
+- What is computational thinking?
+- Breaking complex problems into smaller problems.
+- Identifying patterns.
+- Understanding problem statements.
+- Identifying inputs and expected outputs.
+- Identifying constraints.
+- Identifying edge cases.
 
-- What is a Computer?
-- Evolution & Generations of Computers
-- Characteristics of a Computer *(Interview Perspective Only)*
-- Types of Computers
-- Components of a Computer
-- Hardware vs Software
-- Firmware
-- System Software
-- Application Software
+## 0.2 Algorithm Fundamentals
+- What is an algorithm?
+- Characteristics of a good algorithm.
+- Steps involved in developing an algorithm.
+- Writing step-by-step solutions.
+- Algorithm representation.
+- Real-world algorithms.
 
----
+## 0.3 Pseudocode
+- What is pseudocode?
+- Pseudocode syntax.
+- Writing pseudocode.
+- Conditional logic in pseudocode.
+- Looping in pseudocode.
+- Converting pseudocode into Python.
 
-## 1.2 Input & Output Devices
+## 0.4 Flowcharts
+- What is a flowchart?
+- Flowchart symbols.
+- Start and end symbols.
+- Input and output symbols.
+- Process symbols.
+- Decision symbols.
+- Arrows and flow direction.
+- Conditional flowcharts.
+- Loop flowcharts.
 
-- Input Devices
-- Output Devices
-- Input-Output Devices
-- Real-world Examples
-
----
-
-## ⭐⭐⭐⭐⭐ 1.3 CPU (Central Processing Unit)
-
-- What is CPU?
-- Why CPU is called the Brain
-- CPU Architecture
-- Instruction Cycle
-- ALU (Arithmetic Logic Unit)
-- Control Unit (CU)
-- Registers
-- Cache Memory
-- Instruction Set
-- Pipeline (Basic)
-- Hyperthreading
-- Clock Speed
-- Multi-core Processors
-- CPU Socket
-
----
-
-## ⭐⭐⭐⭐⭐ 1.4 Memory
-
-- What is Memory?
-- Primary Memory
-- Secondary Memory
-- RAM
-- ROM
-- Cache Memory
-- Registers
-- Virtual Memory
+## 0.5 Dry Run and Debugging
+- What is a dry run?
+- Tracing program execution.
+- Tracking variable values.
+- Understanding execution flow.
+- Identifying logical errors.
+- Debugging simple programs.
+- Testing different inputs.
 
 ---
 
-## ⭐⭐⭐⭐ 1.5 Storage Devices
+# PHASE 1 – PYTHON PROGRAMMING FOUNDATIONS FOR DSA
 
-- HDD
-- SSD
-- NVMe SSD
-- Pen Drive
-- Memory Card
-- Optical Storage
-- Cloud Storage
-
----
-
-## ⭐⭐⭐⭐ 1.6 Motherboard
-
-- Motherboard
-- Motherboard Components
-- Chipset
-- Buses
-- Ports
-- Expansion Slots
-- BIOS
-- UEFI
-
----
-
-## ⭐⭐⭐⭐ 1.7 GPU
-
-- What is GPU?
-- CPU vs GPU
-- Parallel Processing
-- GPU in AI
-- GPU in Gaming
-
----
-
-## ⭐⭐⭐⭐⭐ 1.8 Operating System Basics
-
-- What is an Operating System?
-- Types of Operating Systems
-- Kernel
-- Process
-- Program
-- Thread
-- Process vs Thread
-- Multitasking
-- Multiprocessing
-- Multithreading
-- Scheduling (Basic)
-- Deadlock (Basic)
-- File System (Basic)
-
----
-
-## ⭐⭐⭐⭐⭐ 1.9 Computer Networks
-
-- What is a Network?
-- Types of Networks
-- LAN
-- MAN
-- WAN
-- IP Address
-- MAC Address
-- DNS
-- HTTP
-- HTTPS
-- TCP
-- UDP
-- Client-Server Architecture
-- Socket (Basic)
-- Ports
-- Cookies
-- Sessions
-- REST API Basics
-
----
-
-## ⭐⭐⭐⭐⭐ 1.10 How Computers Actually Work
-
-- What happens when you press the Power Button
-- Booting Process
-- POST
-- BIOS
-- UEFI
-- OS Loading
-- Fetch-Decode-Execute Cycle
-- Machine Cycle
-- How Programs Run
-- Source Code
-- Machine Code
-- Bytecode
-- Compiler
-- Interpreter
-- Executable Files
-- Runtime
-- Execution Flow
-
----
-
-## ⭐⭐⭐⭐⭐ 1.11 Memory Fundamentals
-
+## 1.1 Variables and Data Types
 - Variables
-- Objects
-- Memory Addresses
-- References
-- Values vs References
-- Mutable Objects
-- Immutable Objects
-- Stack Memory
-- Heap Memory
-- Stack Frames
-- Call Stack
-- Garbage Collection
-- Memory Leaks (Basic)
+- Integers
+- Floats
+- Strings
+- Booleans
+- Type conversion
+- Input and output
 
----
+## 1.2 Operators
+- Arithmetic operators
+- Comparison operators
+- Logical operators
+- Assignment operators
+- Membership operators
+- Identity operators
+- Bitwise operators
+- Operator precedence
 
-## ⭐⭐⭐⭐⭐ 1.12 Programming Foundations
-
-- What is Programming?
-- What is a Program?
-- Programming Languages
-- High-Level Languages
-- Low-Level Languages
-- Compiler vs Interpreter
-- Variables
-- Data Types
-- Operators
-- Expressions
-- Syntax
-- Semantics
-- Keywords
-- Identifiers
-- Comments
-- Errors
-- Debugging
-- IDE
-- Build vs Run
-- Execution Flow
-
----
-
-## ⭐⭐⭐⭐⭐ 1.13 Problem Solving
-
-- Understanding Problems
-- Breaking Problems
-- Pattern Recognition
-- Dry Run
-- Tracing Variables
-- Edge Cases
-- Brute Force Thinking
-- Optimization Thinking
-- Thinking Like a Programmer
-
----
-
-## ⭐⭐⭐⭐ 1.14 Git & GitHub
-
-- What is Git?
-- What is GitHub?
-- Repository
-- Clone
-- Commit
-- Push
-- Pull
-- Branch
-- Merge
-- Pull Request
-- Merge Conflicts
-
----
-
-## ⭐⭐⭐⭐ 1.15 Linux Basics
-
-- Linux File System
-- pwd
-- ls
-- cd
-- mkdir
-- rm
-- cp
-- mv
-- cat
-- grep
-- chmod
-- nano
-
----
-
-# 🐍 PHASE 2 — PYTHON PROGRAMMING ⭐⭐⭐⭐⭐
-
-## 2.1 Python Basics
-
-- Installing Python
-- Installing VS Code
-- Python Execution
-- Python Interactive Shell (REPL)
-- Variables
-- Data Types
-- Input & Output
-- Type Casting
-- Operators
-
----
-
-## 2.2 Control Flow
-
+## 1.3 Conditional Statements
 - if
 - if-else
 - if-elif-else
-- Nested if
-- match-case
-- for Loop
-- while Loop
+- Nested conditions
+- Conditional expressions
+
+## 1.4 Loops
+- for loop
+- while loop
+- range()
 - break
 - continue
 - pass
+- Nested loops
+
+## 1.5 Functions
+- Function definition
+- Function calling
+- Parameters and arguments
+- Return statements
+- Local and global scope
+- Recursive functions
+- Writing reusable functions
+
+## 1.6 Python Built-in Features for DSA
+- List comprehensions
+- Dictionary comprehensions
+- Set comprehensions
+- Tuple unpacking
+- enumerate()
+- zip()
+- lambda functions
+- map()
+- filter()
+- sorted() with key
+- Custom sorting
+- String formatting
+
+## 1.7 Python Collections and Modules
+- collections.Counter
+- collections.defaultdict
+- collections.deque
+- collections.ChainMap basics
+- heapq module
+- bisect module
+- itertools basics
+- functools basics
 
 ---
 
-## 2.3 Functions
+# PHASE 2 – TIME AND SPACE COMPLEXITY
 
-- Function Basics
-- Parameters
-- Arguments
-- Default Arguments
-- Keyword Arguments
-- Variable-Length Arguments
-- Return Statement
-- Scope
-- Lambda Functions
-- Recursion
+## 2.1 Complexity Fundamentals
+- What is time complexity?
+- What is space complexity?
+- Why complexity analysis matters.
+- Input size and performance.
+- Auxiliary space.
 
----
+## 2.2 Big O Notation
+- O(1) – Constant
+- O(log n) – Logarithmic
+- O(n) – Linear
+- O(n log n) – Linearithmic
+- O(n²) – Quadratic
+- O(n³) – Cubic
+- O(2ⁿ) – Exponential
+- O(n!) – Factorial
 
-## 2.4 Collections
-
-- List
-- Tuple
-- Set
-- Dictionary
-- List Comprehension
-- Dictionary Comprehension
-
----
-
-## 2.5 Strings
-
-- String Basics
-- String Indexing
-- Slicing
-- String Methods
-- String Formatting
-- f-Strings
+## 2.3 Complexity Analysis
+- Best-case complexity
+- Average-case complexity
+- Worst-case complexity
+- Analysing simple loops
+- Analysing nested loops
+- Analysing conditional statements
+- Analysing recursive functions
+- Recursion space complexity
+- Comparing algorithms
+- In-place algorithms
+- Amortized analysis
 
 ---
 
-## 2.6 File Handling
-
-- Reading Files
-- Writing Files
-- File Modes
-- with Statement
-
----
-
-## 2.7 Exception Handling
-
-- try
-- except
-- else
-- finally
-- raise
-- Custom Exceptions
-
----
-
-## 2.8 Modules & Packages
-
-- Import
-- from...import
-- Built-in Modules
-- Creating Modules
-- Packages
-
----
-
-## 2.9 Object-Oriented Programming (OOP)
-
-- Class
-- Object
-- Constructor
-- Instance Variables
-- Class Variables
-- Methods
-- Inheritance
-- Polymorphism
-- Encapsulation
-- Abstraction
-- Composition vs Inheritance
-- SOLID Principles (Introduction)
-
----
-
-## 2.10 APIs
-
-- What is API?
-- REST API
-- JSON
-- GET
-- POST
-- PUT
-- DELETE
-- HTTP Status Codes
-- requests Library
-
-# 🗄️ PHASE 3 — DATABASE (SQL) ⭐⭐⭐⭐⭐
-
-## 3.1 Database Fundamentals
-
-- What is Data?
-- What is Information?
-- Database
-- DBMS
-- RDBMS
-- Features of DBMS
-- Advantages of DBMS
-- Database Architecture (Basic)
-
----
-
-## 3.2 SQL Fundamentals
-
-- What is SQL?
-- SQL Categories
-  - DDL
-  - DML
-  - DQL
-  - DCL
-  - TCL
-
----
-
-## 3.3 Data Types
-
-- Numeric Data Types
-- Character Data Types
-- Date & Time Data Types
-- Boolean
-
----
-
-## 3.4 Constraints
-
-- NOT NULL
-- UNIQUE
-- PRIMARY KEY
-- FOREIGN KEY
-- CHECK
-- DEFAULT
-
----
-
-## 3.5 CRUD Operations
-
-- CREATE
-- INSERT
-- SELECT
-- UPDATE
-- DELETE
-- TRUNCATE
-- DROP
-
----
-
-## 3.6 Querying Data
-
-- WHERE
-- ORDER BY
-- LIMIT
-- DISTINCT
-- ALIAS
-
----
-
-## 3.7 SQL Operators
-
-- Arithmetic Operators
-- Comparison Operators
-- Logical Operators
-- BETWEEN
-- IN
-- LIKE
-- IS NULL
-
----
-
-## 3.8 Aggregate Functions
-
-- COUNT()
-- SUM()
-- AVG()
-- MIN()
-- MAX()
-
----
-
-## 3.9 GROUP BY & HAVING
-
-- GROUP BY
-- HAVING
-
----
-
-## 3.10 Joins
-
-- INNER JOIN
-- LEFT JOIN
-- RIGHT JOIN
-- FULL JOIN
-- SELF JOIN
-- CROSS JOIN
-
----
-
-## 3.11 Subqueries
-
-- Single Row
-- Multiple Row
-- Correlated Subquery
-
----
-
-## 3.12 Set Operators
-
-- UNION
-- UNION ALL
-- INTERSECT
-- EXCEPT / MINUS
-
----
-
-## 3.13 Views
-
-- Creating Views
-- Updating Views
-- Dropping Views
-
----
-
-## 3.14 Indexes
-
-- Clustered Index
-- Non-Clustered Index
-- Composite Index
-
----
-
-## 3.15 Transactions
-
-- COMMIT
-- ROLLBACK
-- SAVEPOINT
-
----
-
-## 3.16 ACID Properties
-
-- Atomicity
-- Consistency
-- Isolation
-- Durability
-
----
-
-## 3.17 Normalization
-
-- 1NF
-- 2NF
-- 3NF
-- BCNF (Introduction)
-
----
-
-## 3.18 Advanced SQL
-
-- Stored Procedures
-- Functions
-- Triggers
-- Common Table Expressions (CTE)
-- Window Functions
-- CASE Expression
-
----
-
-# 🔰 PHASE 4 — DSA FOUNDATIONS ⭐⭐⭐⭐⭐
-
-## 4.1 Introduction to DSA
-
-- What is Data?
-- Information vs Data
-- What is Data Structure?
-- Classification of Data Structures
-- Primitive vs Non-Primitive
-- Linear vs Non-Linear
-- Static vs Dynamic
-- What is an Algorithm?
-- What is ADT?
-- Data Structure vs Algorithm
-- Why DSA?
-- Why Companies Ask DSA?
-- Why Python for DSA?
-
----
-
-## 4.2 Algorithm Design
-
-- Characteristics
-- Correctness
-- Input
-- Output
-- Efficiency
-- Readability
-- Maintainability
-- Scalability
-
----
-
-## 4.3 Pseudocode
-
-- Rules
-- Writing Logic
-- Dry Run
-- Convert to Python
-
----
-
-## 4.4 Flowcharts
-
-- Symbols
-- Decisions
-- Loops
-- Practice Problems
-
----
-
-# 🔰 PHASE 5 — MATHEMATICS & BIT MANIPULATION ⭐⭐⭐⭐
-
-## 5.1 Number Theory
-
-- Even/Odd
-- Prime Numbers
-- Composite Numbers
-- Factors
-- Multiples
-- GCD / HCF
+# PHASE 3 – NUMBER-BASED PROBLEM SOLVING
+
+## 3.1 Basic Number Problems
+- Positive, negative or zero
+- Even or odd
+- Largest of two numbers
+- Largest of three numbers
+- Sum of natural numbers
+- Multiplication tables
+- Count numbers in a range
+
+## 3.2 Digit-Based Problems
+- Count digits
+- Sum of digits
+- Product of digits
+- Reverse a number
+- First and last digit
+- Palindrome number
+- Armstrong number
+- Extract individual digits
+
+## 3.3 Mathematical Problems
+- Factorial
+- Prime number
+- Factors of a number
+- Count factors
+- GCD
 - LCM
-- Euclid Algorithm
-- Divisibility Rules
-- Modular Arithmetic
+- Perfect number
+- Strong number
+- Perfect square
+- Perfect cube
+- Fibonacci series
 
 ---
 
-## 5.2 Mathematical Concepts
+# PHASE 4 – PATTERN PROGRAMMING
 
-- Powers
-- Exponents
-- Logarithms
-- Factorials
-- Trailing Zeros
+## 4.1 Star Patterns
+- Square patterns
+- Right triangle
+- Inverted triangle
+- Pyramid
+- Inverted pyramid
+- Diamond
+- Hollow square
+- Hollow triangle
+
+## 4.2 Number Patterns
+- Increasing number patterns
+- Decreasing number patterns
+- Repeated number patterns
+- Floyd's triangle
+- Pascal's triangle
+
+## 4.3 Alphabet Patterns
+- Alphabet triangles
+- Repeated alphabet patterns
+- Increasing alphabet patterns
+
+## 4.4 Advanced Patterns
+- Nested loop patterns
+- Symmetrical patterns
+- Hollow diamond
+- Mixed character patterns
 
 ---
 
-## 5.3 Bit Manipulation
+# PHASE 5 – ARRAYS AND PYTHON LISTS
 
-- Binary Number System
-- Decimal ↔ Binary Conversion
-- Binary Arithmetic
-- 1's Complement
-- 2's Complement
-- Bitwise Operators
-- Left Shift
-- Right Shift
-- XOR Tricks
-- Prefix XOR
-- Bit Masking
-- Set Bit
-- Clear Bit
-- Toggle Bit
-- Check Bit
-
-# 🔰 PHASE 6 — ARRAYS ⭐⭐⭐⭐⭐
-
-## 6.1 Array Fundamentals
-
-- What is an Array?
-- Memory Representation
+## 5.1 Array Fundamentals
+- What is an array?
+- Array vs Python list
 - Indexing
+- Traversal
+- Updating elements
+- Insertion
+- Deletion
+- Array operations
+
+## 5.2 Basic Array Problems
+- Find maximum element
+- Find minimum element
+- Find sum of elements
+- Find average
+- Find second-largest element
+- Find second-smallest element
+- Reverse an array
+- Count occurrences
+- Search for an element
+
+## 5.3 Intermediate Array Problems
+- Remove duplicates
+- Move zeros to the end
+- Rotate an array
+- Merge two arrays
+- Find missing number
+- Find duplicate elements
+- Find majority element
+- Rearrange positive and negative numbers
+- Find pair with a given sum
+- Dutch National Flag algorithm
+- Cyclic sort
+- Subarray vs subsequence
+
+## 5.4 Advanced Array Problems
+- Maximum subarray sum
+- Kadane's algorithm
+- Maximum sum circular subarray
+- Product of array except self
+- Prefix and suffix products
+- Subarray problems
+- Maximum product subarray
+- Trapping rainwater
+- Container with most water
+
+---
+
+# PHASE 6 – STRINGS
+
+## 6.1 String Fundamentals
+- What is a string?
+- String indexing
+- String slicing
+- String traversal
+- String immutability
+- String methods
+
+## 6.2 Basic String Problems
+- Reverse a string
+- Palindrome string
+- Count vowels and consonants
+- Count characters
+- Count words
+- Convert uppercase and lowercase
+- Remove spaces
+- Replace characters
+
+## 6.3 Intermediate String Problems
+- Character frequency
+- Remove duplicate characters
+- Check anagrams
+- Find duplicate characters
+- First non-repeating character
+- String compression
+- Reverse words
+- Longest common prefix
+
+## 6.4 Advanced String Problems
+- Longest substring without repeating characters
+- Longest palindromic substring
+- Pattern matching
+- String searching algorithms
+- KMP algorithm
+- Rabin-Karp algorithm
+- Z algorithm
+- Rolling hash
+- Manacher's algorithm basics
+- Suffix arrays basics
+
+---
+
+# PHASE 7 – 2D ARRAYS AND MATRICES
+
+## 7.1 Matrix Fundamentals
+- What is a matrix?
+- Rows and columns
+- Matrix representation
+- Matrix traversal
+- Matrix indexing
+
+## 7.2 Basic Matrix Problems
+- Print matrix elements
+- Row-wise traversal
+- Column-wise traversal
+- Sum of matrix elements
+- Row sum and column sum
+- Diagonal elements
+- Transpose a matrix
+- Boundary traversal
+
+## 7.3 Intermediate Matrix Problems
+- Rotate matrix
+- Search in a matrix
+- Search in a sorted matrix
+- Set matrix zeroes
+- Spiral matrix traversal
+- Diagonal traversal
+- Matrix multiplication
+
+---
+
+# PHASE 8 – SEARCHING ALGORITHMS
+
+## 8.1 Linear Search
+- Searching fundamentals
+- Linear search implementation
+- Search element in array
+- Find first occurrence
+- Find last occurrence
+
+## 8.2 Binary Search
+- Binary search fundamentals
+- Binary search implementation
+- Iterative binary search
+- Recursive binary search
+- First and last occurrence
+- Lower bound
+- Upper bound
+- Search insertion position
+
+## 8.3 Advanced Binary Search
+- Search in rotated sorted array
+- Find minimum in rotated array
+- Find peak element
+- Square root using binary search
+- Binary search on answer
+- Search in a 2D matrix
+
+---
+
+# PHASE 9 – SORTING ALGORITHMS
+
+## 9.1 Basic Sorting
+- Bubble sort
+- Selection sort
+- Insertion sort
+
+## 9.2 Advanced Sorting
+- Merge sort
+- Quick sort
+- Heap sort
+- Counting sort
+- Bucket sort
+- Radix sort basics
+
+## 9.3 Sorting Concepts
+- Stable vs unstable sorting
+- In-place vs out-of-place sorting
+- Ascending and descending order
+- Sorting custom objects
+- Sorting by multiple keys
+- Time and space complexity comparison
+
+---
+
+# PHASE 10 – HASHING
+
+## 10.1 Hashing Fundamentals
+- What is hashing?
+- Hash functions
+- Hash tables
+- Hash collisions
+- Collision handling
+- Dictionaries
+- Sets
+- Key-value pairs
+- Counter
+- Defaultdict
+
+## 10.2 Hashing Problems
+- Frequency counting
+- Find duplicates
+- Find missing elements
+- Two Sum
+- Group Anagrams
+- First unique element
+- Intersection of arrays
+- Union of arrays
+- Subarray sum equals K
+- Longest consecutive sequence
+
+---
+
+# PHASE 11 – PREFIX SUM AND DIFFERENCE ARRAYS
+
+## 11.1 Prefix Sum
+- What is prefix sum?
+- Prefix sum construction
+- Range sum queries
+- Prefix sum of arrays
+- Prefix sum with hashing
+- 2D prefix sum
+
+## 11.2 Difference Arrays
+- What is a difference array?
+- Range update operations
+- Reconstructing original arrays
+- Difference array applications
+
+---
+
+# PHASE 12 – TWO POINTERS
+
+## 12.1 Fundamentals
+- What is the two-pointer technique?
+- Opposite-direction pointers
+- Same-direction pointers
+- Pointer movement conditions
+
+## 12.2 Problems
+- Two Sum in sorted array
+- Pair with target sum
+- Remove duplicates
+- Reverse an array
+- Move zeros
+- Container with most water
+- Three Sum
+- Four Sum
+- Trapping rainwater
+
+---
+
+# PHASE 13 – FAST AND SLOW POINTERS
+
+- Fast and slow pointer technique
+- Slow and fast pointer movement
+- Detect cycle in linked list
+- Find middle of linked list
+- Find cycle starting point
+- Happy number
+- Cycle detection in arrays
+
+---
+
+# PHASE 14 – SLIDING WINDOW
+
+## 14.1 Fixed-Size Sliding Window
+- Sliding window fundamentals
+- Window expansion and movement
+- Maximum sum subarray of size K
+- Average of subarrays
+
+## 14.2 Variable-Size Sliding Window
+- Window expansion and shrinking
+- Longest substring without repeating characters
+- Minimum size subarray sum
+- Longest subarray with a condition
+- Longest repeating character replacement
+
+## 14.3 Advanced Problems
+- Sliding window maximum
+- Minimum window substring
+- Count anagrams in a string
+
+---
+
+# PHASE 15 – INTERVALS AND MERGE INTERVALS
+
+- Interval fundamentals
+- Representing intervals
+- Sorting intervals
+- Merge overlapping intervals
+- Insert interval
+- Non-overlapping intervals
+- Meeting rooms
+- Minimum meeting rooms
+- Interval intersection
+
+---
+
+# PHASE 16 – BIT MANIPULATION
+
+## 16.1 Bit Fundamentals
+- Binary number system
+- Bits and bytes
+- Bitwise AND
+- Bitwise OR
+- Bitwise XOR
+- Bitwise NOT
+- Left shift
+- Right shift
+
+## 16.2 Bitwise Techniques
+- Check whether a bit is set
+- Set a bit
+- Clear a bit
+- Toggle a bit
+- Count set bits
+- Check power of two
+- Find single number
+- XOR properties
+
+## 16.3 Advanced Problems
+- Bit masking
+- Bit representation
+- Subsets using bit manipulation
+- Bitwise arithmetic problems
+
+---
+
+# PHASE 17 – RECURSION
+
+## 17.1 Recursion Fundamentals
+- What is recursion?
+- Base condition
+- Recursive call
+- Call stack
+- Recursion tree
+- Stack overflow
+
+## 17.2 Recursion Problems
+- Factorial
+- Fibonacci
+- Sum of natural numbers
+- Reverse a string
+- Reverse an array
+- Palindrome checking
+- Power calculation
+- Digit sum
+- Array traversal using recursion
+- Subsets
+- Subsequences
+
+## 17.3 Advanced Recursion
+- Multiple recursive calls
+- Recursion tree analysis
+- Recursion vs iteration
+- Tail recursion basics
+- Recursion stack analysis
+
+---
+
+# PHASE 18 – BACKTRACKING
+
+## 18.1 Fundamentals
+- What is backtracking?
+- Decision trees
+- Choose, explore and undo
+- Base cases
+- Pruning
+
+## 18.2 Problems
+- Generate subsets
+- Generate permutations
+- Generate combinations
+- Combination Sum
+- Subset Sum
+- N-Queens
+- Sudoku Solver
+- Word Search
+- Palindrome partitioning
+
+---
+
+# PHASE 19 – LINKED LISTS
+
+## 19.1 Fundamentals
+- What is a linked list?
+- Nodes
+- Head and tail
+- Pointers and references
+- Array vs linked list
+
+## 19.2 Types
+- Singly linked list
+- Doubly linked list
+- Circular linked list
+
+## 19.3 Operations
 - Traversal
 - Insertion
 - Deletion
-- Updating
 - Searching
-- 2D Arrays
+- Updating nodes
+- Reversing a linked list
+- Finding middle node
+- Detecting cycles
+- Removing duplicates
+- Merging sorted linked lists
+- Remove Nth node from end
+- Palindrome linked list
+- Add two numbers
+- Merge sort on linked lists
+
+## 19.4 Advanced Problems
+- Reverse nodes in K groups
+- Reorder list
+- Intersection of linked lists
+- Copy list with random pointer
+- LRU cache fundamentals
 
 ---
 
-## 6.2 Array Techniques
+# PHASE 20 – STACKS
 
-- Prefix Sum
-- Running Sum
-- Difference Array
-- Running Maximum
-- Prefix Product
-- Suffix Arrays (Basic)
+## 20.1 Fundamentals
+- What is a stack?
+- LIFO principle
+- Push
+- Pop
+- Peek
+- Stack implementation
+- Stack using Python lists
 
----
-
-## 6.3 Interview Problems
-
-- Largest Element
-- Second Largest
-- Missing Number
-- Move Zeroes
-- Rotate Array
-- Kadane's Algorithm
-- Majority Element
-- Merge Sorted Arrays
-- Best Time to Buy and Sell Stock
+## 20.2 Problems
+- Valid parentheses
+- Balanced brackets
+- Min stack
+- Evaluate postfix expression
+- Infix and postfix basics
+- Infix to postfix conversion
+- Next greater element
+- Previous smaller element
 
 ---
 
-# 🔰 PHASE 7 — TIME & SPACE COMPLEXITY ⭐⭐⭐⭐⭐
+# PHASE 21 – MONOTONIC STACK AND QUEUE
 
-## 7.1 Performance Analysis
+## 21.1 Monotonic Stack
+- Increasing monotonic stack
+- Decreasing monotonic stack
+- Next greater element
+- Next smaller element
+- Daily temperatures
+- Largest rectangle in histogram
+- Stock span problem
 
-- Why Complexity Matters
-- Time Complexity
-- Space Complexity
-- Growth Rate
-- Constant Factors
-
----
-
-## 7.2 Asymptotic Analysis
-
-- Best Case
-- Average Case
-- Worst Case
+## 21.2 Monotonic Queue
+- Monotonic queue fundamentals
+- Sliding window maximum
+- Sliding window minimum
 
 ---
 
-## 7.3 Complexity Notations
+# PHASE 22 – QUEUES AND DEQUES
 
-- Big O
-- Big Omega (Ω)
-- Big Theta (Θ)
+## 22.1 Queue Fundamentals
+- What is a queue?
+- FIFO principle
+- Enqueue
+- Dequeue
+- Front and rear
+- Queue implementation
+- Deque implementation using Python
 
----
+## 22.2 Queue Types
+- Simple queue
+- Circular queue
+- Double-ended queue
+- Priority queue
 
-## 7.4 Common Time Complexities
-
-- O(1)
-- O(log n)
-- O(√n)
-- O(n)
-- O(n log n)
-- O(n²)
-- O(n³)
-- O(2ⁿ)
-- O(n!)
-
----
-
-## 7.5 Complexity Analysis
-
-- Single Loop
-- Nested Loops
-- Multiple Loops
-- Recursion
-- Mixed Complexity
+## 22.3 Problems
+- Implement queue using stacks
+- Implement stack using queues
+- First non-repeating character in a stream
+- Sliding window problems
+- Queue-based simulations
 
 ---
 
-# 🔰 PHASE 8 — SEARCHING ⭐⭐⭐⭐⭐
+# PHASE 23 – TREES AND BINARY TREES
 
-- Linear Search
-- Binary Search
-- Lower Bound
-- Upper Bound
-- Binary Search on Answer
+## 23.1 Tree Fundamentals
+- What is a tree?
+- Root
+- Parent and child
+- Leaf nodes
+- Height and depth
+- Subtrees
+- Tree terminology
 
-Problems:
+## 23.2 Binary Trees
+- Binary tree
+- Full binary tree
+- Complete binary tree
+- Perfect binary tree
+- Balanced binary tree
 
-- Search Insert Position
-- First & Last Occurrence
-- Peak Element
-- Square Root using Binary Search
+## 23.3 Tree Traversals
+- Preorder traversal
+- Inorder traversal
+- Postorder traversal
+- Level-order traversal
+- Recursive traversal
+- Iterative traversal
+- Morris traversal
 
----
+## 23.4 Tree Construction
+- Construct tree from preorder and inorder
+- Construct tree from inorder and postorder
+- Serialize binary tree
+- Deserialize binary tree
 
-# 🔰 PHASE 9 — SORTING ⭐⭐⭐⭐⭐
-
-- Bubble Sort
-- Selection Sort
-- Insertion Sort
-- Merge Sort
-- Quick Sort
-- Heap Sort
-- Counting Sort
-- Radix Sort
-- Quick Select
-- Stable vs Unstable Sorting
-- In-place vs Out-place Sorting
-
----
-
-# 🔰 PHASE 10 — RECURSION ⭐⭐⭐⭐⭐
-
-- Thinking Recursively
-- Base Case
-- Recursive Case
-- Call Stack
-- Stack Frames
-- Stack Overflow
-- Recursion Tree
-- Tail Recursion
-- Divide & Conquer
-- Backtracking Introduction
-
-Problems:
-
-- Factorial
-- Fibonacci
-- Reverse String
-- Generate Subsequences
+## 23.5 Tree Problems
+- Maximum depth
+- Minimum depth
+- Count nodes
+- Invert binary tree
+- Symmetric tree
+- Diameter of binary tree
+- Lowest common ancestor
+- Path sum
+- Right-side view
+- Vertical order traversal
+- Boundary traversal
 
 ---
 
-# 🔰 PHASE 11 — STRINGS ⭐⭐⭐⭐
+# PHASE 24 – BINARY SEARCH TREES
 
-- String Memory
-- ASCII
-- Unicode
-- Character Operations
-- Frequency Counting
-- Palindrome
-- Anagram
-- Compression
-- Pattern Matching Basics
-
-Problems:
-
-- Reverse String
-- Valid Palindrome
-- Longest Common Prefix
-- String Compression
-
----
-
-# 🔰 PHASE 12 — HASHING ⭐⭐⭐⭐⭐
-
-- Hash Function
-- Hash Table
-- Collisions
-- Dictionary
-- Set
-- Counter
-- Frequency Maps
-
-Problems:
-
-- Two Sum
-- Group Anagrams
-- Longest Consecutive Sequence
-- Duplicate Detection
-- Top K Frequent Elements
-
----
-
-# 🔰 PHASE 13 — TWO POINTERS ⭐⭐⭐⭐⭐
-
-## Concepts
-
-- Same Direction
-- Opposite Direction
-- Fast & Slow Pointer
-
-Problems:
-
-- Pair Sum
-- Remove Duplicates
-- Move Zeroes
-- Container With Most Water
-- Trapping Rain Water
-- Linked List Cycle
-
----
-
-# 🔰 PHASE 14 — SLIDING WINDOW ⭐⭐⭐⭐⭐
-
-## Concepts
-
-- Fixed Window
-- Variable Window
-
-Problems:
-
-- Maximum Sum Subarray
-- Longest Substring Without Repeating Characters
-- Minimum Window Substring
-- Fruits Into Baskets
-- Longest Repeating Character Replacement
-
----
-
-# 🔰 PHASE 15 — LINKED LIST ⭐⭐⭐⭐⭐
-
-## Fundamentals
-
-- Nodes
-- Memory Layout
-- Singly Linked List
-- Doubly Linked List
-- Circular Linked List
-- Dummy Node Technique
-
-Problems:
-
-- Reverse Linked List
-- Detect Cycle
-- Middle Node
-- Merge Two Sorted Lists
-- Remove Nth Node
-- Intersection of Two Lists
-- Palindrome Linked List
-
----
-
-# 🔰 PHASE 16 — STACK ⭐⭐⭐⭐⭐
-
-## Fundamentals
-
-- Stack
-- Stack Operations
-- Applications
-
-Problems:
-
-- Balanced Parentheses
-- Next Greater Element
-- Monotonic Stack
-- Min Stack
-- Evaluate Postfix Expression
-
----
-
-# 🔰 PHASE 17 — QUEUE ⭐⭐⭐⭐⭐
-
-## Fundamentals
-
-- Queue
-- Circular Queue
-- Deque
-- Priority Queue
-
-Problems:
-
-- Implement Queue
-- Sliding Window Maximum
-- Design Circular Queue
-
----
-
-# 🔰 PHASE 18 — TREES ⭐⭐⭐⭐⭐
-
-## Fundamentals
-
-- Tree Terminology
-- Binary Tree
-- Binary Search Tree (BST)
-
-Traversals:
-
-- Preorder
-- Inorder
-- Postorder
-- Level Order (BFS)
-
-Concepts:
-
-- DFS
-- BFS
-- Height
-- Depth
-- Balanced Trees
-- Lowest Common Ancestor
-- Diameter of Tree
-
-Problems:
-
-- Maximum Depth
-- Invert Binary Tree
+- What is a BST?
+- BST properties
+- Searching
+- Insertion
+- Deletion
+- Minimum and maximum values
 - Validate BST
-- Path Sum
+- Lowest common ancestor
+- Kth smallest element
+- Inorder successor
+- Inorder predecessor
+- Balanced BST basics
+- Recover BST
+- Range queries in BST
 
 ---
 
-# 🔰 PHASE 19 — HEAP ⭐⭐⭐⭐⭐
+# PHASE 25 – HEAPS AND PRIORITY QUEUES
 
-- Min Heap
-- Max Heap
+## 25.1 Heap Fundamentals
+- What is a heap?
+- Min heap
+- Max heap
+- Heap properties
+- Heap implementation
+- Heap insertion
+- Heap deletion
 - Heapify
-- Priority Queue
 
-Problems:
-
-- K Largest Elements
-- Kth Smallest Element
-- Top K Frequent Elements
-- Merge K Sorted Lists
-
----
-
-# 🔰 PHASE 20 — GRAPHS ⭐⭐⭐⭐⭐
-
-## Fundamentals
-
-- Graph Representation
-- Adjacency Matrix
-- Adjacency List
-
-Traversal
-
-- BFS
-- DFS
-
-Algorithms
-
-- Topological Sort
-- Dijkstra's Algorithm
-- Bellman-Ford Algorithm
-- Floyd-Warshall (Basic)
-- Union Find (Disjoint Set)
-- Minimum Spanning Tree
-  - Prim's Algorithm
-  - Kruskal's Algorithm
-
-Problems:
-
-- Number of Islands
-- Clone Graph
-- Course Schedule
+## 25.2 Problems
+- Kth largest element
+- Kth smallest element
+- Top K frequent elements
+- Merge K sorted lists
+- Find median from data stream
+- Heap sort
 
 ---
 
-# 🔰 PHASE 21 — DYNAMIC PROGRAMMING ⭐⭐⭐⭐⭐
+# PHASE 26 – TRIES
 
-## Concepts
-
-- Recursion vs DP
-- Memoization
-- Tabulation
-- State Transition Thinking
-
-Problems:
-
-- Fibonacci
-- Climbing Stairs
-- House Robber
-- Coin Change
-- 0/1 Knapsack
-- Longest Increasing Subsequence
-- Longest Common Subsequence
-- Edit Distance
+- What is a trie?
+- Trie nodes
+- Prefix trees
+- Trie insertion
+- Trie searching
+- Prefix searching
+- Word dictionary
+- Word search applications
+- Word break basics
+- Advanced trie applications
 
 ---
 
-# 🔰 PHASE 22 — GREEDY ⭐⭐⭐⭐
+# PHASE 27 – GRAPH FUNDAMENTALS
 
-- Greedy Strategy
-- Activity Selection
-- Fractional Knapsack
-- Huffman Coding
+## 27.1 Graph Concepts
+- What is a graph?
+- Vertices and edges
+- Directed graphs
+- Undirected graphs
+- Weighted graphs
+- Unweighted graphs
+- Connected graphs
+- Cyclic and acyclic graphs
+- Degree of a vertex
 
-Problems:
+## 27.2 Graph Representation
+- Adjacency matrix
+- Adjacency list
+- Edge list
 
+---
+
+# PHASE 28 – GRAPH TRAVERSAL
+
+## 28.1 BFS
+- Breadth-First Search
+- Queue-based traversal
+- Level-order traversal
+- Shortest path in unweighted graphs
+- Multi-source BFS
+- Bidirectional BFS
+
+## 28.2 DFS
+- Depth-First Search
+- Recursive DFS
+- Iterative DFS
+- Connected components
+- Cycle detection
+- Flood fill
+- Number of islands
+
+## 28.3 Additional Graph Problems
+- Bipartite graph checking
+- 2-colouring
+- Graph traversal applications
+
+---
+
+# PHASE 29 – TOPOLOGICAL SORTING
+
+- Directed Acyclic Graphs (DAG)
+- Topological ordering
+- Kahn's algorithm
+- DFS-based topological sorting
+- Course schedule
+- Dependency resolution
+- Cycle detection in directed graphs
+
+---
+
+# PHASE 30 – SHORTEST PATH ALGORITHMS
+
+- Shortest path fundamentals
+- BFS shortest path
+- Dijkstra's algorithm
+- Bellman-Ford algorithm
+- Floyd-Warshall algorithm
+- Shortest path in DAG
+- 0-1 BFS basics
+- A* algorithm basics
+
+---
+
+# PHASE 31 – MINIMUM SPANNING TREES
+
+- What is a spanning tree?
+- Minimum spanning tree
+- Kruskal's algorithm
+- Prim's algorithm
+- Weighted graph applications
+
+---
+
+# PHASE 32 – DISJOINT SET UNION (UNION FIND)
+
+- What is DSU?
+- Parent arrays
+- Find operation
+- Union operation
+- Path compression
+- Union by rank
+- Union by size
+- Cycle detection
+- Connected components
+- Kruskal's algorithm applications
+
+---
+
+# PHASE 33 – GREEDY ALGORITHMS
+
+## 33.1 Fundamentals
+- What is a greedy algorithm?
+- Greedy choice property
+- Optimal substructure
+- Greedy vs dynamic programming
+
+## 33.2 Problems
+- Activity selection
+- Fractional knapsack
+- Minimum number of coins
+- Job sequencing
 - Jump Game
 - Gas Station
-- Assign Cookies
+- Meeting rooms
+- Interval scheduling
+- Huffman coding basics
 
 ---
 
-# 🔰 PHASE 23 — TRIES ⭐⭐⭐⭐
+# PHASE 34 – DYNAMIC PROGRAMMING FUNDAMENTALS
 
-- Trie Structure
-- Insert
-- Search
-- Delete
-- Prefix Matching
+## 34.1 Introduction
+- What is dynamic programming?
+- Overlapping subproblems
+- Optimal substructure
+- Memoization
+- Tabulation
+- Recursion vs DP
+- State definition
+- State transition
+- Base cases
+- Space optimisation
+- Reconstructing DP solutions
 
-Problems:
-
-- Implement Trie
-- Word Dictionary
-- Replace Words
-
----
-
-# 🔰 PHASE 24 — ADVANCED TREES ⭐⭐⭐⭐
-
-## Segment Tree
-
-- Construction
-- Range Query
-- Point Update
-
----
-
-## Fenwick Tree (Binary Indexed Tree)
-
-- Construction
-- Prefix Sum
-- Range Sum Query
-- Update Operation
+## 34.2 Basic Problems
+- Fibonacci
+- Climbing stairs
+- House robber
+- Min cost climbing stairs
+- Frog jump
+- Maximum sum without adjacent elements
 
 ---
 
-# 🎯 INTERVIEW PRACTICE (AFTER DSA)
+# PHASE 35 – DYNAMIC PROGRAMMING ON ARRAYS AND STRINGS
 
-- Pattern-Based Problem Solving
-- LeetCode Blind 75
-- NeetCode 150
-- Striver's A2Z DSA Sheet
-- Company-wise Questions
-- Mock Interviews
-- Time Complexity Analysis
-- Space Complexity Analysis
+- 0/1 Knapsack
+- Unbounded Knapsack
+- Coin Change
+- Longest Increasing Subsequence
+- Longest Common Subsequence
+- Longest Common Substring
+- Edit Distance
+- Word Break
+- Partition Equal Subset Sum
+- Maximum Product Subarray
+- Stock buy and sell problems
+- LIS optimised using binary search
 
 ---
 
-# 🚀 FINAL OUTCOME
+# PHASE 36 – DYNAMIC PROGRAMMING ON GRIDS AND SUBSEQUENCES
 
-After completing this roadmap, you will have:
+## 36.1 Grid DP
+- Unique Paths
+- Unique Paths with Obstacles
+- Minimum Path Sum
+- Triangle minimum path sum
+- Maximum falling path sum
 
-## Computer Science Fundamentals
+## 36.2 Subsequence DP
+- Longest Increasing Subsequence
+- Longest Bitonic Subsequence
+- Longest Palindromic Subsequence
+- Distinct Subsequences
+- Minimum Insertions to Make Palindrome
 
-- Computer Organization
-- Operating Systems
-- Computer Networks
-- Programming Fundamentals
-- Memory Management
-- Git & GitHub
-- Linux Basics
+---
 
-## Programming
+# PHASE 37 – ADVANCED DYNAMIC PROGRAMMING
 
-- Python (Complete)
-- Object-Oriented Programming
-- APIs
-- SQL
+- DP on trees
+- DP on graphs
+- Bitmask DP
+- Interval DP
+- State compression
+- Digit DP fundamentals
+- Space optimisation
+- Matrix chain multiplication
+- Advanced DP problem-solving
 
-## Problem Solving
+---
 
-- Mathematics
-- Bit Manipulation
-- Algorithms
-- Data Structures
+# PHASE 38 – ADVANCED DATA STRUCTURES
 
-## Interview Readiness
+## 38.1 Segment Trees
+- Segment tree fundamentals
+- Tree construction
+- Range queries
+- Point updates
+- Lazy propagation
 
-- Coding Interviews
-- Technical Interviews
-- Campus Placements
-- Product-Based Company Preparation
+## 38.2 Fenwick Trees
+- Binary Indexed Tree
+- Prefix sum queries
+- Point updates
+- Range queries
+
+## 38.3 Additional Structures
+- Sparse tables
+- Advanced tries
+- Advanced tree structures
+- Treap basics
+- Square root decomposition
+
+---
+
+# PHASE 39 – INTERVIEW PROBLEM-SOLVING PATTERNS
+
+- Frequency counting
+- In-place modification
+- Prefix and suffix techniques
+- Binary search on answer
+- Cyclic sort
+- Kadane's algorithm
+- Top K elements
+- K-way merge
+- Matrix traversal
+- Fast and slow pointers
+- Monotonic stack
+- Backtracking patterns
+- Graph traversal patterns
+- Dynamic programming patterns
+- Divide and conquer
+- Meet in the middle
+- Coordinate compression
+- Sweep line algorithm
+- Offline query processing
+- Randomised algorithms basics
+- Reservoir sampling basics
+- Binary lifting
+
+---
+
+# PHASE 40 – LEETCODE AND CODING INTERVIEW PREPARATION
+
+## 40.1 Beginner Level
+- LeetCode Easy problems
+- Arrays
+- Strings
+- Number problems
+- Hashing
+- Searching
+- Sorting
+
+## 40.2 Intermediate Level
+- LeetCode Medium problems
+- Two pointers
+- Sliding window
+- Binary search
+- Linked lists
+- Stacks and queues
+- Trees
+- Graphs
+- Greedy
+- Dynamic programming
+
+## 40.3 Advanced Level
+- Selected LeetCode Hard problems
+- Advanced graph algorithms
+- Advanced dynamic programming
+- Complex data structures
+- Optimisation challenges
+
+## 40.4 MNC Coding Interview Preparation
+- Company-specific coding questions
+- Online coding assessments
+- Timed problem-solving
+- Technical interview simulations
+- Debugging questions
+- Complexity analysis
+- Explaining solutions
+- Edge-case testing
+- Code optimisation
+- Mock coding interviews
+- Brute force to optimised solutions
+- Constraint-based algorithm selection
+- Handling large inputs
+- Recognising time-limit issues
+- Writing clean and readable code
+- Explaining code line by line
+- Solving problems under time pressure
+
+---
+
+# PHASE 41 – MATHEMATICAL AND NUMBER THEORY ALGORITHMS
+
+- Sieve of Eratosthenes
+- Segmented sieve basics
+- Prime factorisation
+- Modular arithmetic
+- Modular exponentiation
+- Fast exponentiation
+- Euclidean algorithm
+- Extended Euclidean algorithm basics
+- Greatest common divisor applications
+- Combinatorics basics
+- Permutations and combinations
+- Pigeonhole principle basics
+
+---
+
+# PHASE 42 – ADVANCED GRAPH ALGORITHMS
+
+- Strongly Connected Components
+- Kosaraju's algorithm
+- Tarjan's algorithm basics
+- Bridges in graphs
+- Articulation points
+- Eulerian paths and circuits
+- Hamiltonian path basics
+
+---
+
+# PHASE 43 – ADDITIONAL ADVANCED ALGORITHM TECHNIQUES
+
+- Advanced string searching applications
+- Advanced graph problem-solving
+- Advanced range-query techniques
+- Algorithm optimisation
+- Binary lifting applications
+- Sparse table applications
+- Advanced tree problem-solving
+- Complex problem pattern recognition
+
+---
+
+# DAILY PROBLEM-SOLVING TRACK
+
+## Daily Practice Rules
+
+1. Solve at least one problem every day.
+2. Understand the problem before writing code.
+3. Identify input and output.
+4. Identify constraints and edge cases.
+5. Write the logic in simple English.
+6. Perform a manual dry run.
+7. Write Python code independently.
+8. Test normal and edge cases.
+9. Analyse time and space complexity when appropriate.
+10. Review mistakes and retry difficult problems.
+
+## FIRST 30 DAYS – LOGICAL THINKING CHALLENGE
+
+| Day | Problem | Main Concept |
+|---|---|---|
+| 1 | Positive, Negative or Zero | Conditions |
+| 2 | Largest of Two Numbers | Comparison |
+| 3 | Even or Odd | Modulus |
+| 4 | Sum of Natural Numbers | Loops |
+| 5 | Count Even Numbers | Conditions + Loops |
+| 6 | Factorial | Loops |
+| 7 | Reverse a Number | Digit Extraction |
+| 8 | Palindrome Number | Number Logic |
+| 9 | Prime Number | Divisibility |
+| 10 | Count Digits | Loops |
+| 11 | Sum of Digits | Digit Extraction |
+| 12 | Product of Digits | Digit Extraction |
+| 13 | Armstrong Number | Mathematical Logic |
+| 14 | GCD of Two Numbers | Euclidean Algorithm |
+| 15 | LCM of Two Numbers | Mathematical Logic |
+| 16 | Fibonacci Series | Iteration |
+| 17 | Find Largest Element in a List | Arrays |
+| 18 | Find Smallest Element in a List | Arrays |
+| 19 | Find Second Largest Element | Array Traversal |
+| 20 | Reverse a List | Arrays |
+| 21 | Count Occurrences of an Element | Frequency |
+| 22 | Remove Duplicates | Sets |
+| 23 | Move Zeros to the End | Array Manipulation |
+| 24 | Check Palindrome String | Strings |
+| 25 | Count Vowels | Strings |
+| 26 | Character Frequency | Hashing |
+| 27 | Find Missing Number | Array Logic |
+| 28 | Linear Search | Searching |
+| 29 | Binary Search | Searching |
+| 30 | Running Sum of an Array | Prefix Sum |
+
+**Note:** This is the initial 30-day challenge, not a requirement to complete every problem in exactly 30 calendar days. Spend extra time whenever needed.
+
+---
+
+# DAILY LEARNING FORMAT
+
+For every new DSA topic:
+
+1. Simple explanation.
+2. Interview-ready definition.
+3. Real-world example.
+4. Python implementation.
+5. Explanation of important code lines.
+6. Dry run.
+7. Time and space complexity.
+8. Practice questions.
+9. One daily problem.
+10. Code review and feedback.
+11. Revision of previously learned concepts.
+
+---
+
+# PROBLEM DIFFICULTY PROGRESSION
+
+- Level 1: Very Easy – Build basic logical thinking.
+- Level 2: Easy – Develop independent coding ability.
+- Level 3: LeetCode Easy – Learn common patterns.
+- Level 4: LeetCode Medium – Improve algorithmic thinking.
+- Level 5: Selected LeetCode Hard – Advanced problem-solving.
+
+---
+
+# REVISION AND PROGRESS TRACKING
+
+## Revision Strategy
+- Revise the previous day's topic.
+- Revisit difficult problems.
+- Solve previously attempted questions without looking at solutions.
+- Maintain a mistake notebook.
+- Practise explaining solutions aloud.
+- Revisit concepts after increasing intervals.
+
+## Progress Tracking
+For every topic, track:
+- Not Started
+- Learning
+- Practice in Progress
+- Completed
+- Needs Revision
+
+---
+
+# FINAL LEARNING OBJECTIVE
+
+By following this roadmap, the goal is to develop the ability to:
+
+- Understand unfamiliar coding problems.
+- Develop logical solutions independently.
+- Select appropriate data structures.
+- Choose efficient algorithms.
+- Analyse time and space complexity.
+- Write clean Python code.
+- Solve LeetCode problems.
+- Pass MNC coding assessments.
+- Explain solutions confidently in technical interviews.
+- Recognise problem-solving patterns independently.
+
+**GOLDEN RULE:** Don't memorise solutions. Understand the logic, practise consistently, learn from mistakes and develop independent problem-solving skills.
+
+**STARTING POINT: DAY 1 – LOGICAL THINKING AND BASIC PROBLEM-SOLVING.**
