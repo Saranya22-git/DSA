@@ -295,3 +295,20 @@ age = 25
 |Array size|	Number of elements allowed	|1 <= len(arr) <= 1000|
 |Data type|	Type of accepted input|	Integer only|
 |Time limit|	Maximum execution time|	1 second|
+
+---
+
+*Constraints are the limitations or conditions specified in a problem statement. They define the allowed input values, input size and other restrictions that our solution must satisfy.*
+
+**Example:** *Find the largest number in a list*
+
+*Given ```numbers = [10,25,15,40,30]```*
+
+*Constraints*
+- *List must contain atleast 1 element*
+- *List can contain at most 100 elements*
+- *Every element must be an integer*
+- *Each number must be between 1 and 1000*
+
+---
+
