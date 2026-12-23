@@ -9,6 +9,9 @@ Hey everybody!!!
     - [**What is Computational Thinking?**](#what-is-computational-thinking)
     - [**Breaking Complex Problems into Smaller Problems**](#breaking-complex-problems-into-smaller-problems)
     - [**Identifying Patterns**](#identifying-patterns)
+    - [**Understanding problem statements**](#understanding-problem-statements)
+    - [**Identifying inputs and expected outputs**](#identifying-inputs-and-expected-outputs)
+    - [**Identifying constraints**](#identifying-constraints)
 
 # **LOGICAL THINKING & PROBLEM-SOLVING FOUNDATIONS**
 
@@ -234,3 +237,61 @@ c = 15
 
 ---
 
+### **Understanding problem statements**
+
+*A problem statement is a description of a task or problem that needs to be solved.*
+
+**Example:** 
+
+**Problem -** *Write a program to find the largest number in a list*
+
+*What does this question ask?*
+- *We are given a list of numbers*
+- *We need to identify the largest value*
+- *We must produce that largest value as the answer*
+
+*Understanding a problem statement means carefully reading and analysing a problem to identify what needs to be done, what result is expected, and what conditions must be considered before writing code.*
+
+---
+
+### **Identifying inputs and expected outputs**
+
+**Input:** *An input is the information or data given to a program so that it can perform a task*
+
+**Output:** *An output is the result produced by a program after processing the input*
+
+**Example:** *Add two numbers*
+
+- *Input - 10 and 20*
+- *Processing - Addition*
+- *Output - 30*
+
+*Input is the data provided to a program, while output is the result produced after processing the data.*
+
+---
+
+### **Identifying constraints**
+
+*Constraints are the conditions or limitations given in a problem that we must follow while solving it.*
+
+**Example:** *The person's age must be between 1 and 120*
+
+```python
+age = 25
+```
+
+- *Constraint: Age must be between 1 and 120*
+- *If the input age is 150 it violates the constraint because 150 is outside the allowed range*
+
+---
+
+**Common types of constraints**
+
+|Constraint|	Meaning|	Example|
+|----------|---------|---------|
+|Minimum value|	Smallest allowed value	|N >= 1|
+|Maximum value|	Largest allowed value|	N <= 100|
+|Range	|Allowed interval	|1 <= N <= 100|
+|Array size|	Number of elements allowed	|1 <= len(arr) <= 1000|
+|Data type|	Type of accepted input|	Integer only|
+|Time limit|	Maximum execution time|	1 second|
